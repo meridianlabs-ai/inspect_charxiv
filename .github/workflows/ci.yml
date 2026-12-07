@@ -13,7 +13,7 @@ jobs:
         with:
           persist-credentials: false
       # Ruff only reads the source, so the project itself does not install.
-      - uses: meridianlabs-ai/actions/install-python-dependencies@be5fbc6e05dfc8f67a5d84830c53a2c3b03d3b3c # main
+      - uses: meridianlabs-ai/actions/install-python-dependencies@ecd0304614b6f53087c247973a9f76422163b78c # main
         with:
           versions: locked
           python-version: "3.12"
@@ -31,7 +31,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: meridianlabs-ai/actions/install-python-dependencies@be5fbc6e05dfc8f67a5d84830c53a2c3b03d3b3c # main
+      - uses: meridianlabs-ai/actions/install-python-dependencies@ecd0304614b6f53087c247973a9f76422163b78c # main
         with:
           versions: locked
           python-version: "3.12"
@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: meridianlabs-ai/actions/install-python-dependencies@be5fbc6e05dfc8f67a5d84830c53a2c3b03d3b3c # main
+      - uses: meridianlabs-ai/actions/install-python-dependencies@ecd0304614b6f53087c247973a9f76422163b78c # main
         with:
           versions: locked
           python-version: ${{ matrix.python-version }}
