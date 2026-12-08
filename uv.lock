@@ -1274,7 +1274,7 @@ wheels = [
 
 [[package]]
 name = "inspect-swe"
-version = "0.3.3"
+version = "0.3.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "agent-client-protocol" },
@@ -1288,9 +1288,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/81/1b/867291209d839a3a52670571d8654ddd5cb1887a94cc79c0c150bdd66774/inspect_swe-0.3.3.tar.gz", hash = "sha256:7e95a43f3eb2d5a48e869e7057a3fbf5d97071d30285b160354d0792ab5052e4", size = 209465, upload-time = "2026-11-27T12:28:38.096Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/bf/b01fcf1c2bcc7d6f3faab30f9aa7ff7d323165e3e892663f311d94729b7f/inspect_swe-0.3.4.tar.gz", hash = "sha256:edb416a9d49dd48bcd31498a103cb0623a1357c846943f5dc5a0e34bd3816aaf", size = 212695, upload-time = "2026-12-01T15:45:02.42Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8c/f2/9c829e883797aeffa1f54f5cea7b01338de7ca804c4033bc24416d8abb85/inspect_swe-0.3.3-py3-none-any.whl", hash = "sha256:0512c2bc7084b9a51f1aeb3372cd47a52872fec09d8605955e2e194d99f123fb", size = 251473, upload-time = "2026-11-27T12:28:36.645Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/95/568c8d711cb77d2f073d4db3f43a21d6e71000bed2c2b019f5c89496ab6b/inspect_swe-0.3.4-py3-none-any.whl", hash = "sha256:9f01b945c88c619b50ba7b9ab8d6dcbad0cbe5aa86ecf7e8c9c56ac59be90c90", size = 254980, upload-time = "2026-12-01T15:45:00.9Z" },
 ]
 
 [[package]]
@@ -1452,11 +1452,11 @@ wheels = [
 
 [[package]]
 name = "jsonpath-ng"
-version = "1.16.0"
+version = "1.17.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ca/15/bfb28139fc18edbc8a360aff4bd98be981065410eeabdf10b8d3ea8f982f/jsonpath_ng-1.16.0.tar.gz", hash = "sha256:a81066736e00d47d0c2b5c510d12b78d09b40fd1ec954e7beff1954a55606099", size = 124800, upload-time = "2026-11-04T14:37:02.513Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/f4/adb52f19b9fca982ae52b85fb444a5b6a5635b0b2970be3ef24a87ef4d10/jsonpath_ng-1.17.0.tar.gz", hash = "sha256:779a24f77c1dce34ed24027afc24f27438e34b931ef40f85b768ea071ced24e9", size = 129131, upload-time = "2026-12-01T00:09:17.645Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/59/a7/189b9c567504a84670cac5375bac7a1a1e2e2de260caae4298bbfc9b3168/jsonpath_ng-1.16.0-py3-none-any.whl", hash = "sha256:c5e28ddd70ebcaeba9af3c2b880933fbfeb108b5e68c9edb84e1b57803091218", size = 86201, upload-time = "2026-11-04T14:37:00.784Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/07/f775b290a5708098c6555454b3a2525b6836c566866879c073efb52d4af5/jsonpath_ng-1.17.0-py3-none-any.whl", hash = "sha256:5a44c1d0a02d3f83228256a4a87fcab017f843bf3e0c091a5bb0054fa89431db", size = 87009, upload-time = "2026-12-01T00:09:16.425Z" },
 ]
 
 [[package]]
@@ -2459,14 +2459,14 @@ wheels = [
 
 [[package]]
 name = "opentelemetry-api"
-version = "1.45.2"
+version = "1.45.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/19/14/cf3a6b6448849656e1e5f4e2101f3988dc6789724050096aba1bc5ccf592/opentelemetry_api-1.45.2.tar.gz", hash = "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4", size = 73277, upload-time = "2026-10-29T17:29:37.888Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c1/6f/232335085d0f5b1fd61fcbae1099a2d433ac4d0e5ab5f8423a1a9861a8d8/opentelemetry_api-1.45.3.tar.gz", hash = "sha256:3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5", size = 73279, upload-time = "2026-12-01T09:38:28.314Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a9/2d/610db864d7513158cebb8f36cc88e67e73bd6c7aa1905ef18d89e1281c81/opentelemetry_api-1.45.2-py3-none-any.whl", hash = "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34", size = 60335, upload-time = "2026-10-29T17:29:06.955Z" },
+    { url = "https://files.pythonhosted.org/packages/47/20/9cae605f31522831fdda12161c543b011295177d5179dcf48b3f3d89913c/opentelemetry_api-1.45.3-py3-none-any.whl", hash = "sha256:7b9fcabfdfda5167446caa86641f085915fc1eb7ea9cbd23038c861f6a3c02bf", size = 60336, upload-time = "2026-12-01T09:38:07.013Z" },
 ]
 
 [[package]]
